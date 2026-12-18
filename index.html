@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ml" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>സമുദായ ശക്തീകരണവർഷം - 2026 | ക്വിസ്</title>
+  <meta name="description" content="സീറോമലബാർ സമുദായ ശക്തീകരണവർഷം - 2026 കൈപ്പുസ്തകം: അധ്യായം തിരിച്ചുള്ള പരിശീലന ക്വിസ്." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <button id="homeBrandBtn" class="brand" type="button" aria-label="ഹോം പേജിലേക്ക് മടങ്ങുക">
+        <span class="brand-badge" aria-hidden="true">✦</span>
+        <span class="brand-text">
+          <span class="brand-title" id="headerTitle">സമുദായ ശക്തീകരണവർഷം - 2026</span>
+          <span class="brand-sub">ഇന്ററാക്ടീവ് ക്വിസ് പ്ലാറ്റ്‌ഫോം</span>
+        </span>
+      </button>
+
+      <div class="topbar-controls">
+        <div class="font-control" role="group" aria-label="അക്ഷരവലിപ്പം">
+          <button type="button" class="icon-btn font-btn" data-size="sm" title="ചെറിയ അക്ഷരം">A-</button>
+          <button type="button" class="icon-btn font-btn active" data-size="md" title="സാധാരണ അക്ഷരം">A</button>
+          <button type="button" class="icon-btn font-btn" data-size="lg" title="വലിയ അക്ഷരം">A+</button>
+        </div>
+        <button id="themeToggleBtn" class="icon-btn" type="button" aria-label="തീം മാറ്റുക" title="ലൈറ്റ് / ഡാർക്ക് മോഡ്">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- HOME VIEW -->
+    <section id="homeView" class="view active">
+      <div class="hero-card">
+        <span class="hero-pill">സീറോമലബാർ സമുദായ ശക്തീകരണവർഷം • 2026</span>
+        <h1 id="heroTitle">അധ്യായം തിരിച്ചുള്ള പരിശീലന ക്വിസ്</h1>
+        <p id="heroSubtitle">ഓരോ അധ്യായവും തിരഞ്ഞെടുത്ത് പഠനമോഡിലോ പരീക്ഷാമോഡിലോ പരിശീലിക്കാം. സ്കോറുകളും അധ്യായങ്ങളുടെ ലിങ്കുകളും വാട്‌സ്ആപ്പിലൂടെ പങ്കുവയ്ക്കാം.</p>
+        <div class="hero-actions">
+          <label class="btn btn-secondary file-upload-btn" for="localJsonInput">
+            <span>📂 ലോക്കൽ JSON തുറക്കുക</span>
+            <input type="file" id="localJsonInput" accept=".json,application/json" hidden />
+          </label>
+          <button id="shareAppBtn" type="button" class="btn btn-ghost">🔗 ആപ്പ് ലിങ്ക് പങ്കിടുക</button>
+        </div>
+      </div>
+
+      <!-- CORS / Local File Info Banner (shown only if fetch fails) -->
+      <div id="corsBanner" class="alert-banner hidden" role="alert">
+        <div class="alert-icon">ℹ️</div>
+        <div>
+          <strong>ലോക്കൽ ഫയൽ മോഡിലാണ് തുറന്നിരിക്കുന്നത്:</strong>
+          <code>index.html</code> നേരിട്ട് ഡബിൾ-ക്ലിക്ക് ചെയ്യുമ്പോൾ ബ്രൗസറുകൾ <code>data/*.json</code> ഫയലുകൾ ഓട്ടോമാറ്റിക്കായി വായിക്കുന്നത് തടയും.
+          മുകളിലുള്ള <strong>“ലോക്കൽ JSON തുറക്കുക”</strong> ബട്ടൺ ഉപയോഗിച്ച് <code>data/chapter3.json</code> നേരിട്ട് തിരഞ്ഞെടുക്കാം, അല്ലെങ്കിൽ ലോക്കൽ സെർവർ (VS Code Live Server / <code>python -m http.server</code>) അല്ലെങ്കിൽ GitHub Pages വഴി തുറക്കാം.
+        </div>
+      </div>
+
+      <div id="resumeBanner" class="resume-banner hidden">
+        <div>
+          <span class="resume-label">പൂർത്തിയാക്കാത്ത ക്വിസ് ഉണ്ട്</span>
+          <p id="resumeDetails" class="resume-details"></p>
+        </div>
+        <div class="resume-actions">
+          <button id="resumeQuizBtn" type="button" class="btn btn-primary btn-sm">തുടരുക</button>
+          <button id="discardResumeBtn" type="button" class="btn btn-ghost btn-sm">കളയുക</button>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2>ലഭ്യമായ അധ്യായങ്ങൾ</h2>
+        <span id="chapterCountBadge" class="count-badge"></span>
+      </div>
+
+      <div id="chaptersGrid" class="chapters-grid" aria-live="polite">
+        <div class="loading-state">അധ്യായങ്ങൾ ലോഡ് ചെയ്യുന്നു...</div>
+      </div>
+    </section>
+
+    <!-- CHAPTER SETUP VIEW -->
+    <section id="setupView" class="view">
+      <div class="back-row">
+        <button id="setupBackBtn" type="button" class="btn btn-ghost btn-sm">← എല്ലാ അധ്യായങ്ങളും</button>
+        <button id="setupShareBtn" type="button" class="btn btn-ghost btn-sm">🔗 ഈ അധ്യായം പങ്കിടുക</button>
+      </div>
+
+      <div class="setup-card">
+        <div class="setup-header">
+          <span id="setupChapterTag" class="chapter-tag">അധ്യായം 3</span>
+          <h1 id="setupTitle"></h1>
+          <p id="setupSubtitle" class="muted"></p>
+          <p id="setupMeta" class="setup-meta"></p>
+        </div>
+
+        <div class="setup-grid">
+          <div class="setup-group">
+            <label class="group-label">ക്വിസ് മോഡ്</label>
+            <div class="segmented" id="modeSelector">
+              <button type="button" class="seg-btn active" data-mode="study">
+                <strong>പഠന മോഡ് (Study)</strong>
+                <span>ഉടൻ ശരിയുത്തരവും വിശദീകരണവും കാണാം</span>
+              </button>
+              <button type="button" class="seg-btn" data-mode="exam">
+                <strong>പരീക്ഷാ മോഡ് (Exam)</strong>
+                <span>അവസാനം മാത്രം മാർക്കും വിശദീകരണവും</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="setup-group">
+            <label class="group-label">ചോദ്യങ്ങളുടെ എണ്ണം</label>
+            <div class="chip-row" id="countSelector">
+              <button type="button" class="chip" data-count="10">10</button>
+              <button type="button" class="chip" data-count="20">20</button>
+              <button type="button" class="chip" data-count="30">30</button>
+              <button type="button" class="chip active" data-count="all">എല്ലാം</button>
+            </div>
+          </div>
+
+          <div class="setup-group toggles-group">
+            <label class="toggle-row">
+              <span>
+                <strong>ഓപ്ഷനുകൾ ക്രമം മാറ്റുക (Shuffle Options)</strong>
+                <small>എല്ലാ ചോദ്യങ്ങളിലും A, B, C, D ക്രമം മാറിവരും</small>
+              </span>
+              <input type="checkbox" id="shuffleOptionsToggle" checked />
+            </label>
+            <label class="toggle-row">
+              <span>
+                <strong>ചോദ്യങ്ങളുടെ ക്രമം മാറ്റുക (Shuffle Questions)</strong>
+                <small>ചോദ്യങ്ങൾ റാൻഡം ക്രമത്തിൽ ചോദിക്കും</small>
+              </span>
+              <input type="checkbox" id="shuffleQuestionsToggle" />
+            </label>
+          </div>
+        </div>
+
+        <div class="setup-footer">
+          <button id="startQuizBtn" type="button" class="btn btn-primary btn-lg">ക്വിസ് ആരംഭിക്കുക →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section id="quizView" class="view">
+      <div class="quiz-topbar">
+        <button id="quitQuizBtn" type="button" class="btn btn-ghost btn-sm">✕ നിർത്തുക</button>
+        <div class="quiz-stats">
+          <span id="quizChapterLabel" class="stat-pill stat-chapter"></span>
+          <span id="quizProgressPill" class="stat-pill">1 / 57</span>
+          <span id="quizLiveScorePill" class="stat-pill stat-score">✓ 0</span>
+          <span id="quizTimerPill" class="stat-pill stat-timer">⏱ 00:00</span>
+        </div>
+        <button id="openPaletteBtn" type="button" class="btn btn-secondary btn-sm">☰ ചോദ്യങ്ങൾ</button>
+      </div>
+
+      <div class="progress-track" aria-hidden="true">
+        <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>
+      </div>
+
+      <article class="question-card">
+        <div class="question-meta">
+          <span id="questionNumberBadge" class="q-badge">ചോദ്യം 1</span>
+          <button id="flagQuestionBtn" type="button" class="flag-btn" aria-pressed="false" title="റിവ്യൂവിനായി അടയാളപ്പെടുത്തുക">
+            <span id="flagIcon">☆</span> അടയാളപ്പെടുത്തുക
+          </button>
+        </div>
+
+        <h2 id="questionText" class="question-text"></h2>
+
+        <div id="optionsList" class="options-list" role="radiogroup" aria-label="ഉത്തരങ്ങൾ"></div>
+
+        <div id="explanationBox" class="explanation-box hidden" aria-live="polite">
+          <div class="explanation-header">
+            <span id="explanationVerdict" class="verdict-pill"></span>
+            <span class="explanation-label">വിശദീകരണം</span>
+          </div>
+          <p id="explanationText"></p>
+        </div>
+      </article>
+
+      <div class="quiz-nav">
+        <button id="prevBtn" type="button" class="btn btn-secondary">← മുൻപത്തേത്</button>
+        <div class="quiz-nav-right">
+          <button id="nextBtn" type="button" class="btn btn-primary">അടുത്തത് →</button>
+          <button id="finishBtn" type="button" class="btn btn-success hidden">സമർപ്പിക്കുക ✓</button>
+        </div>
+      </div>
+
+      <p class="kbd-hint">കീബോർഡ്: <code>A-D</code> അല്ലെങ്കിൽ <code>1-4</code> ഉത്തരം തിരഞ്ഞെടുക്കാൻ • <code>←</code> / <code>→</code> നീങ്ങാൻ</p>
+    </section>
+
+    <!-- RESULTS VIEW -->
+    <section id="resultsView" class="view">
+      <div class="result-card">
+        <span id="resultModeBadge" class="hero-pill"></span>
+        <h1 id="resultHeading">ക്വിസ് പൂർത്തിയായി!</h1>
+        <p id="resultChapterTitle" class="muted"></p>
+
+        <div class="score-hero">
+          <div class="score-ring" id="scoreRing">
+            <div class="score-ring-inner">
+              <span id="resultPercent" class="score-percent">0%</span>
+              <span id="resultFraction" class="score-fraction">0 / 0</span>
+            </div>
+          </div>
+
+          <div class="result-metrics">
+            <div class="metric metric-correct">
+              <span class="metric-val" id="metricCorrect">0</span>
+              <span class="metric-label">ശരി</span>
+            </div>
+            <div class="metric metric-wrong">
+              <span class="metric-val" id="metricWrong">0</span>
+              <span class="metric-label">തെറ്റ്</span>
+            </div>
+            <div class="metric metric-skipped">
+              <span class="metric-val" id="metricSkipped">0</span>
+              <span class="metric-label">വിട്ടുകളഞ്ഞത്</span>
+            </div>
+            <div class="metric metric-time">
+              <span class="metric-val" id="metricTime">00:00</span>
+              <span class="metric-label">സമയം</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button id="shareScoreBtn" type="button" class="btn btn-primary">📤 സ്കോർ പങ്കിടുക</button>
+          <button id="whatsappShareBtn" type="button" class="btn btn-whatsapp">💬 WhatsApp-ൽ ഷെയർ ചെയ്യുക</button>
+          <button id="retryWrongBtn" type="button" class="btn btn-secondary hidden">🔁 തെറ്റിയവ മാത്രം വീണ്ടും ചെയ്യുക</button>
+          <button id="retakeQuizBtn" type="button" class="btn btn-secondary">↻ വീണ്ടും ശ്രമിക്കുക</button>
+          <button id="resultsHomeBtn" type="button" class="btn btn-ghost">🏠 അധ്യായങ്ങളിലേക്ക്</button>
+        </div>
+      </div>
+
+      <div class="review-section">
+        <div class="section-header review-header">
+          <h2>ഉത്തരങ്ങളുടെ അവലോകനം</h2>
+          <div class="chip-row" id="reviewFilterRow">
+            <button type="button" class="chip active" data-filter="all">എല്ലാം</button>
+            <button type="button" class="chip" data-filter="wrong">തെറ്റിയവ</button>
+            <button type="button" class="chip" data-filter="correct">ശരിയായവ</button>
+            <button type="button" class="chip" data-filter="flagged">അടയാളപ്പെടുത്തിയവ</button>
+          </div>
+        </div>
+        <div id="reviewList" class="review-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- QUESTION PALETTE MODAL -->
+  <div id="paletteModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="paletteTitle">
+    <div class="modal-backdrop" id="paletteBackdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="paletteTitle">ചോദ്യങ്ങളുടെ പട്ടിക</h3>
+        <button id="closePaletteBtn" type="button" class="icon-btn" aria-label="അടയ്ക്കുക">✕</button>
+      </div>
+      <div class="palette-legend">
+        <span><i class="dot dot-current"></i> ഇപ്പോഴത്തേത്</span>
+        <span><i class="dot dot-answered"></i> ഉത്തരം നൽകി</span>
+        <span><i class="dot dot-flagged"></i> അടയാളപ്പെടുത്തി</span>
+      </div>
+      <div id="paletteGrid" class="palette-grid"></div>
+      <div class="modal-footer">
+        <button id="paletteFinishBtn" type="button" class="btn btn-success btn-sm">ക്വിസ് സമർപ്പിക്കുക</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>സീറോമലബാർ സമുദായ ശക്തീകരണവർഷം - 2026 കൈപ്പുസ്തകം</span>
+      <span>•</span>
+      <span id="footerStats">ഓഫ്‌ലൈൻ &amp; സ്റ്റാറ്റിക് JSON റെഡി</span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
