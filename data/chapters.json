@@ -1,0 +1,105 @@
+{
+  "appTitle": "സമുദായ ശക്തീകരണവർഷം - 2026 ക്വിസ്",
+  "appSubtitle": "സീറോമലബാർ സമുദായ ശക്തീകരണവർഷം കൈപ്പുസ്തകം — അധ്യായം 3 മുതൽ 10 വരെയുള്ള സമ്പൂർണ്ണ പരിശീലന ക്വിസ് (578 ചോദ്യങ്ങൾ)",
+  "chapters": [
+    {
+      "id": "chapter-3",
+      "number": "3",
+      "title": "അധ്യായം 3: സമുദായം എന്ന ആശയം",
+      "subtitle": "Concept, Identity, and Significance",
+      "description": "സമുദായം എന്ന ആശയം, സാമൂഹികശാസ്ത്ര-ഭരണഘടനാ-തിരുവചന കാഴ്ചപ്പാടുകൾ, സ്വത്വബോധം, സഭയും സമുദായവും.",
+      "file": "data/chapter3.json",
+      "questionCount": 57
+    },
+    {
+      "id": "chapter-4",
+      "number": "4",
+      "title": "അധ്യായം 4: സമുദായബോധം വളർത്താനുള്ള മാർഗങ്ങൾ",
+      "subtitle": "Ways to Build Community Consciousness",
+      "description": "വിശ്വാസവും ധാർമികതയും, ചരിത്രപഠനം, വ്യതിരിക്തത, തനതാത്മകതകൾ, ഭരണഘടനാ ന്യൂനപക്ഷാവകാശങ്ങൾ.",
+      "file": "data/chapter4.json",
+      "questionCount": 52
+    },
+    {
+      "id": "chapter-5-part-1",
+      "number": "5 (ഭാഗം 1)",
+      "title": "അധ്യായം 5 (ഭാഗം 1): സമുദായചരിത്രം",
+      "subtitle": "Community History — Part 1",
+      "description": "മാർത്തോമാക്രിസ്ത്യാനികൾ, അച്ചടി-വിദ്യാഭ്യാസം, സാഹിത്യം, ആതുരശുശ്രൂഷ, കൃഷി, വ്യാപാരം, ബാങ്കിങ്, കല, കായികം.",
+      "file": "data/chapter5-part1.json",
+      "questionCount": 53
+    },
+    {
+      "id": "chapter-5-part-2",
+      "number": "5 (ഭാഗം 2)",
+      "title": "അധ്യായം 5 (ഭാഗം 2): സമുദായചരിത്രം",
+      "subtitle": "Community History — Part 2",
+      "description": "പൗരാവകാശ പ്രക്ഷോഭങ്ങൾ, വിദ്യാഭ്യാസ സമരങ്ങൾ, ഹൈറേഞ്ച്-മലബാർ കുടിയേറ്റം, സ്വാതന്ത്ര്യസമര നായകർ, നവഭാരതസൃഷ്ടി.",
+      "file": "data/chapter5-part2.json",
+      "questionCount": 61
+    },
+    {
+      "id": "chapter-5-overview",
+      "number": "5 (സംഗ്രഹം)",
+      "title": "അധ്യായം 5: സമുദായചരിത്രം (സംഗ്രഹ ക്വിസ്)",
+      "subtitle": "Community History — Combined Overview",
+      "description": "അധ്യായം 5 മുഴുവനായും ഉൾക്കൊള്ളുന്ന 31 പ്രധാന ചോദ്യങ്ങളുടെ സംഗ്രഹ ക്വിസ്.",
+      "file": "data/chapter5-overview.json",
+      "questionCount": 31
+    },
+    {
+      "id": "chapter-6",
+      "number": "6",
+      "title": "അധ്യായം 6: വെല്ലുവിളികൾ",
+      "subtitle": "Challenges Facing the Community",
+      "description": "ജനസംഖ്യാശോഷണം, സാമ്പത്തിക-തൊഴിൽ-വിദ്യാഭ്യാസ പ്രതിസന്ധികൾ, രാഷ്ട്രീയ-മാധ്യമ-കുടുംബ-പ്രവാസി-മിഷൻ വെല്ലുവിളികൾ.",
+      "file": "data/chapter6.json",
+      "questionCount": 68
+    },
+    {
+      "id": "chapter-7-part-1",
+      "number": "7 (ഭാഗം 1)",
+      "title": "അധ്യായം 7 (ഭാഗം 1): കർമ്മപദ്ധതികൾ",
+      "subtitle": "Action Plan — Part 1",
+      "description": "ഹ്രസ്വകാല-ദീർഘകാല ലക്ഷ്യങ്ങൾ, സമുദായബോധം, ജനസംഖ്യ, സാമ്പത്തിക-കാർഷിക-തൊഴിൽ-വിദ്യാഭ്യാസ കർമപദ്ധതികൾ.",
+      "file": "data/chapter7-part1.json",
+      "questionCount": 50
+    },
+    {
+      "id": "chapter-7-part-2",
+      "number": "7 (ഭാഗം 2)",
+      "title": "അധ്യായം 7 (ഭാഗം 2): കർമ്മപദ്ധതികളും ത്വരിതലക്ഷ്യങ്ങളും",
+      "subtitle": "Action Plan & Immediate Goals — Part 2",
+      "description": "രാഷ്ട്രീയ-മാധ്യമ-സാമൂഹികനീതി-കുടുംബ-ആരോഗ്യ-പ്രവാസി-മിഷൻ പദ്ധതികളും ത്വരിതലക്ഷ്യങ്ങളും.",
+      "file": "data/chapter7-part2.json",
+      "questionCount": 51
+    },
+    {
+      "id": "chapter-8",
+      "number": "8",
+      "title": "അധ്യായം 8: ക്രമീകരണങ്ങൾ",
+      "subtitle": "Basic Arrangements & Governance",
+      "description": "രൂപത-ഫൊറോന-ഇടവക കമ്മിറ്റികൾ, വിഭവസമാഹരണം, പ്രതിമാസ വിലയിരുത്തൽ, കേന്ദ്രീകൃത സമുദായ ഓഫീസ്.",
+      "file": "data/chapter8.json",
+      "questionCount": 54
+    },
+    {
+      "id": "chapter-9",
+      "number": "9",
+      "title": "അധ്യായം 9: സമുദായ ശക്തീകരണ സംവിധാനങ്ങൾ",
+      "subtitle": "Community Empowerment Structures",
+      "description": "ഹെൽപ് ഡെസ്ക്, കരിയർ ഗൈഡൻസ്, ലീഗൽ-മീഡിയ-ഫാമിലി കൗൺസിലിംഗ് സെല്ലുകൾ, പ്രൊഫഷണൽ ഫോറങ്ങൾ.",
+      "file": "data/chapter9.json",
+      "questionCount": 51
+    },
+    {
+      "id": "chapter-10",
+      "number": "10",
+      "title": "അധ്യായം 10: സമുദായ ശക്തീകരണ മാതൃകകൾ",
+      "subtitle": "Diocesan Models for Empowerment",
+      "description": "വിവിധ രൂപതകളിലെ മാതൃകാ പദ്ധതികൾ: CARP, APOSTLE, DISA, CMRF, പ്രചോദിനി, ഹാദൂസ, ഫെഡാർ, STARS, Aider, പറോക്, EDEN.",
+      "file": "data/chapter10.json",
+      "questionCount": 50
+    }
+  ]
+}
